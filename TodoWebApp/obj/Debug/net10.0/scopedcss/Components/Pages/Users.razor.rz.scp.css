@@ -1,0 +1,58 @@
+.users-hero[b-wq9px9ackr] {
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #f4f3ef, #e7efe8);
+    margin-bottom: 2rem;
+}
+
+.eyebrow[b-wq9px9ackr] {
+    font-size: 0.75rem;
+    letter-spacing: 0.25rem;
+    color: #3a6c5c;
+    margin-bottom: 0.5rem;
+}
+
+.lead[b-wq9px9ackr] {
+    color: #4a525c;
+    max-width: 520px;
+}
+
+.users-list[b-wq9px9ackr] {
+    display: grid;
+    gap: 1rem;
+}
+
+.user-card[b-wq9px9ackr] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 1.5rem;
+    border-radius: 14px;
+    background: #ffffff;
+    border: 1px solid #e4e0da;
+    box-shadow: 0 8px 18px rgba(24, 29, 33, 0.05);
+}
+
+.user-card h3[b-wq9px9ackr] {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.user-card p[b-wq9px9ackr] {
+    margin: 0.25rem 0 0;
+    color: #5a616a;
+}
+
+.pill[b-wq9px9ackr] {
+    background: #e7f2ed;
+    color: #1d5c46;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.pill.warn[b-wq9px9ackr] {
+    background: #fff1e6;
+    color: #a64b1a;
+}

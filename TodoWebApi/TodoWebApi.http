@@ -1,0 +1,26 @@
+@TodoWebApi_HostAddress = http://localhost:5021
+@Auth0_Tenant = dev-ylv3pakvzm8yqq6q.us.auth0.com
+@Auth0_ClientId = Q98qSUfkMGL44YpInNR4LGtY0AuynW1B
+@Auth0_ClientSecret = t0tXKoROG6nl8ThiEPQmX0ulEzxxI7s9Dzz-PZIUnImz66BNwBL9XerTeDuSHWdg
+@Auth0_Audience = TodoWebApi
+
+### 1) Hent access token (M2M)
+# @name getToken
+POST https://{{Auth0_Tenant}}/oauth/token
+Content-Type: application/json
+Accept: application/json
+
+{
+  "client_id": "{{Auth0_ClientId}}",
+  "client_secret": "{{Auth0_ClientSecret}}",
+  "audience": "{{Auth0_Audience}}",
+  "grant_type": "client_credentials",
+  "scope": "todo:read todo:write"
+}
+
+### 2) Brug token i Web API kald
+GET {{TodoWebApi_HostAddress}}/todoitems
+Authorization: Bearer {{getToken.response.body.$.access_token}}
+Accept: application/json
+
+###
